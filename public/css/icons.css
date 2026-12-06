@@ -1,0 +1,227 @@
+/* ============================================================================
+   COMMERCIAL VECTOR ICON SYSTEM: SQUIRCLE BADGES, SEMANTIC TONES & ALIGNMENT
+   ============================================================================ */
+.ico {
+  width: 1.22em;
+  height: 1.22em;
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
+  stroke-width: 2.25;
+}
+
+.ico [opacity] {
+  opacity: 0.28;
+}
+
+/* Page Header Squircle Emblem */
+.page-ico {
+  width: 44px;
+  height: 44px;
+  border-radius: 13px;
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  color: var(--accent-bright);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.page-ico .ico {
+  width: 23px;
+  height: 23px;
+}
+
+/* Sidebar Commercial Squircle Nav Tile */
+.nav-ico {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-strong);
+  color: var(--text-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+}
+
+.nav-ico .ico {
+  width: 20px;
+  height: 20px;
+}
+
+.nav-btn:hover .nav-ico {
+  border-color: var(--accent-border);
+  background: var(--accent-soft);
+  color: var(--accent-bright);
+}
+
+.nav-btn.active .nav-ico {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-on);
+}
+
+.nav-danger:hover .nav-ico {
+  background: var(--danger-soft);
+  border-color: rgba(239, 68, 68, 0.35);
+  color: var(--danger-text);
+}
+
+/* Brand Emblem */
+.brand-emblem {
+  background: linear-gradient(135deg, var(--accent) 0%, var(--accent-deep) 100%);
+  border: none;
+  color: var(--accent-on);
+}
+
+.brand-emblem .ico {
+  width: 24px;
+  height: 24px;
+}
+
+.brand-emblem.lg .ico {
+  width: 30px;
+  height: 30px;
+}
+
+/* Semantic KPI Icon Palettes (Stripe / Linear / Shopify Style) */
+.kpi-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 13px;
+  border: 1px solid transparent;
+}
+
+.kpi-icon .ico {
+  width: 24px;
+  height: 24px;
+}
+
+.kpi-icon.tone-emerald {
+  background: rgba(16, 185, 129, 0.14);
+  border-color: rgba(16, 185, 129, 0.3);
+  color: #10b981;
+}
+
+.kpi-icon.tone-blue {
+  background: rgba(59, 130, 246, 0.14);
+  border-color: rgba(59, 130, 246, 0.3);
+  color: #3b82f6;
+}
+
+.kpi-icon.tone-amber {
+  background: rgba(245, 158, 11, 0.14);
+  border-color: rgba(245, 158, 11, 0.3);
+  color: #f59e0b;
+}
+
+.kpi-icon.tone-violet {
+  background: rgba(139, 92, 246, 0.14);
+  border-color: rgba(139, 92, 246, 0.3);
+  color: #8b5cf6;
+}
+
+/* Panel, Modal, Button, Input & Empty-State Vector Sizing */
+.panel-title-left .ico {
+  width: 21px;
+  height: 21px;
+  color: var(--accent-bright);
+}
+
+.modal-header h3 .ico {
+  width: 23px;
+  height: 23px;
+  color: var(--accent-bright);
+}
+
+.btn .ico {
+  width: 18px;
+  height: 18px;
+}
+
+.btn-sm .ico {
+  width: 16px;
+  height: 16px;
+}
+
+.icon-btn {
+  color: var(--text-primary);
+}
+
+.icon-btn .ico {
+  width: 21px;
+  height: 21px;
+}
+
+.theme-switch .ico {
+  width: 20px;
+  height: 20px;
+  color: var(--accent-bright);
+  transition: transform 0.24s var(--ease-snappy);
+}
+
+.theme-switch:hover .ico {
+  transform: rotate(-14deg) scale(1.08);
+}
+
+.input-icon-wrap > .ico,
+.search-box > .ico {
+  position: absolute;
+  left: 14px;
+  width: 19px;
+  height: 19px;
+  color: var(--text-secondary);
+  pointer-events: none;
+}
+
+.breadcrumb .ico {
+  width: 15px;
+  height: 15px;
+  color: var(--text-muted);
+}
+
+.feed-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 11px;
+}
+
+.feed-icon .ico {
+  width: 20px;
+  height: 20px;
+}
+
+.empty-state .ico {
+  width: 44px;
+  height: 44px;
+  opacity: 0.6;
+  margin: 0 auto 12px;
+  display: block;
+  color: var(--accent-bright);
+}
+
+.chat-empty-pane .ico {
+  width: 54px;
+  height: 54px;
+  color: var(--accent-bright);
+  opacity: 0.72;
+}
+
+.toast-item .ico {
+  width: 21px;
+  height: 21px;
+  color: #34d399;
+}
+
+.toast-item.toast-err .ico {
+  color: #f87171;
+}
+
+.mini-icon-btn .ico {
+  width: 15px;
+  height: 15px;
+}

@@ -1,0 +1,25 @@
+name = "mmo-telebot-shop"
+main = "src/index.ts"
+compatibility_date = "2025-03-01"
+
+# Static Web Admin SPA
+[assets]
+directory = "./public"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+
+# D1 Serverless SQLite Database
+# Tạo DB trên Cloudflare: npx wrangler d1 create mmo-shop-db
+# Sau đó thay database_id bên dưới bằng ID thực tế khi deploy remote
+[[d1_databases]]
+binding = "DB"
+database_name = "mmo-shop-db"
+database_id = "0bdfe99f-f6f8-4959-aed3-c45b3d777b33"
+migrations_dir = "migrations"
+
+# Cron chạy đầu mỗi giờ để xóa đơn hàng & phôi đã bán quá 7 ngày
+[triggers]
+crons = ["0 * * * *"]
+
+[vars]
+ORDER_RETENTION_DAYS = "7"

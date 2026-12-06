@@ -1,0 +1,40 @@
+<div id="login-view" class="login-wrap hidden">
+  <button
+    id="login-theme-btn"
+    class="theme-switch floating-theme-switch"
+    type="button"
+    aria-label="Chuyển đổi giao diện Sáng / Tối"
+  >
+    <span data-ico="moon" data-ico-cls="theme-icon-dark"></span>
+    <span data-ico="sun" data-ico-cls="theme-icon-light"></span>
+    <span class="theme-label">Chế độ tối</span>
+  </button>
+
+  <div class="login-card">
+    <div class="login-head">
+      <div class="brand-emblem lg"><span data-ico="brand"></span></div>
+      <h1>Trung Tâm Quản Trị Bán Hàng</h1>
+      <p>Quản lý toàn bộ sản phẩm, kho tài khoản, phản hồi Bot Telegram và nạp tiền tự động thời gian thực.</p>
+    </div>
+    <form id="login-form">
+      <div class="field">
+        <label for="login-password">Mật khẩu quản trị viên</label>
+        <div class="input-icon-wrap">
+          <span data-ico="key"></span>
+          <input
+            id="login-password"
+            type="password"
+            autocomplete="current-password"
+            placeholder="Nhập mật khẩu đăng nhập..."
+            required
+          />
+        </div>
+      </div>
+      <p id="login-error" class="form-error hidden"></p>
+      <button type="submit" class="btn btn-primary btn-lg" style="width: 100%">
+        <span data-ico="login"></span>
+        <span>Đăng nhập hệ thống</span>
+      </button>
+    </form>
+  </div>
+</div>

@@ -1,0 +1,10 @@
+# Sao chép file này thành .dev.vars khi chạy local (npx wrangler dev)
+# Khi lên production dùng: npx wrangler secret put <KEY_NAME>
+
+TELEGRAM_BOT_TOKEN="123456789:REPLACE_WITH_YOUR_BOT_TOKEN"
+TELEGRAM_WEBHOOK_SECRET="mmo_tg_secret_change_me_99281"
+ADMIN_PASSWORD="admin_strong_password_2026"
+ADMIN_JWT_SECRET="jwt_hmac_secret_32chars_minimum_change_me"
+DATA_ENCRYPTION_KEY="aes256_secret_key_for_stock_encryption"
+BANK_WEBHOOK_SECRET="sepay_or_casso_webhook_secret_key"
+ADMIN_TELEGRAM_ID="123456789"

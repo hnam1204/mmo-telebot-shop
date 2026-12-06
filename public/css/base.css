@@ -1,0 +1,103 @@
+/* ============================================================================
+   BASE RESET & ZERO-LAG SNAPPY TRANSITIONS (NO BLUR ORBS, NO SVG NOISE)
+   ============================================================================ */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--bg-canvas);
+  background-image: var(--canvas-glow);
+  background-repeat: no-repeat;
+  color: var(--text-primary);
+  font-size: 16px;
+  line-height: 1.6;
+  min-height: 100dvh;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+input, select, textarea, button {
+  font-family: var(--font-main);
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* Snappy 150ms GPU-only card reveal (zero waiting lag when switching tabs) */
+.stagger-item {
+  animation: snappyIn 0.18s var(--ease-snappy) both;
+}
+
+@keyframes snappyIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Crisp static status indicator (0fps idle GPU usage) */
+.live-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 40px;
+  padding: 0 14px;
+  border-radius: 99px;
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  color: var(--accent-bright);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.beacon {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent-bright);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+/* Lightweight Skeleton Loader & Empty State */
+.skeleton {
+  border-radius: 10px;
+  background: var(--bg-elevated);
+  opacity: 0.65;
+  animation: pulseSoft 1.2s ease-in-out infinite alternate;
+}
+
+@keyframes pulseSoft {
+  from { opacity: 0.45; }
+  to { opacity: 0.85; }
+}
+
+.empty-state {
+  text-align: center;
+  padding: 40px 20px;
+  color: var(--text-muted);
+  font-size: 15.5px;
+}
+
+.empty-state i {
+  font-size: 40px;
+  opacity: 0.55;
+  margin-bottom: 12px;
+  display: block;
+}

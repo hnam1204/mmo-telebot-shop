@@ -1,0 +1,106 @@
+<div id="app-view" class="admin-layout hidden">
+  <aside class="sidebar" id="admin-sidebar">
+    <div class="sidebar-brand">
+      <div class="brand-mark-compact">
+        <span class="brand-emblem"><span data-ico="brand"></span></span>
+        <div class="brand-text-col">
+          <span class="brand-title" id="sidebar-shop-name">MMO AUTO SHOP</span>
+          <span class="brand-role">Bán hàng tự động 24/7</span>
+        </div>
+      </div>
+      <button
+        id="btn-toggle-rail"
+        class="icon-btn"
+        type="button"
+        aria-label="Thu gọn thanh điều hướng"
+        aria-expanded="true"
+        title="Thu gọn / Mở rộng menu"
+      >
+        <span data-ico="sidebar"></span>
+      </button>
+    </div>
+
+    <nav class="sidebar-nav" aria-label="Điều hướng quản trị">
+      <div class="nav-group-label">Kinh doanh trực tiếp</div>
+      <button class="nav-btn active" data-tab="dashboard" data-tooltip="Tổng quan trực tiếp">
+        <span class="nav-left"><span class="nav-ico"><span data-ico="dashboard"></span></span><span class="nav-label">Tổng quan trực tiếp</span></span>
+      </button>
+      <button class="nav-btn" data-tab="products" data-tooltip="Sản phẩm & Kho hàng">
+        <span class="nav-left"><span class="nav-ico"><span data-ico="package"></span></span><span class="nav-label">Sản phẩm &amp; Kho hàng</span></span>
+      </button>
+      <button class="nav-btn" data-tab="orders" data-tooltip="Đơn hàng (7 ngày)">
+        <span class="nav-left"><span class="nav-ico"><span data-ico="orders"></span></span><span class="nav-label">Đơn hàng (7 ngày)</span></span>
+      </button>
+      <button class="nav-btn" data-tab="deposits" data-tooltip="Nạp tiền tự động">
+        <span class="nav-left"><span class="nav-ico"><span data-ico="bank"></span></span><span class="nav-label">Nạp tiền tự động</span></span>
+        <span id="badge-unmatched" class="nav-badge badge-warn hidden">0</span>
+      </button>
+
+      <div class="nav-group-label">Chăm sóc &amp; Bot Telegram</div>
+      <button class="nav-btn" data-tab="menu" data-tooltip="Menu Bot Telegram">
+        <span class="nav-left"><span class="nav-ico"><span data-ico="menu"></span></span><span class="nav-label">Menu Bot Telegram</span></span>
+      </button>
+      <button class="nav-btn" data-tab="templates" data-tooltip="Nội dung trả lời Bot">
+        <span class="nav-left"><span class="nav-ico"><span data-ico="chat-template"></span></span><span class="nav-label">Nội dung trả lời Bot</span></span>
+      </button>
+      <button class="nav-btn" data-tab="promos" data-tooltip="Khuyến mãi & Quà tặng">
+        <span class="nav-left"><span class="nav-ico"><span data-ico="promo"></span></span><span class="nav-label">Khuyến mãi &amp; Quà tặng</span></span>
+      </button>
+      <button class="nav-btn" data-tab="tickets" data-tooltip="Hỗ trợ & Bảo hành">
+        <span class="nav-left"><span class="nav-ico"><span data-ico="support"></span></span><span class="nav-label">Hỗ trợ &amp; Bảo hành</span></span>
+        <span id="badge-tickets" class="nav-badge badge-err hidden">0</span>
+      </button>
+      <button class="nav-btn" data-tab="users" data-tooltip="Khách hàng">
+        <span class="nav-left"><span class="nav-ico"><span data-ico="users"></span></span><span class="nav-label">Khách hàng</span></span>
+      </button>
+
+      <div class="nav-group-label">Thiết lập</div>
+      <button class="nav-btn" data-tab="settings" data-tooltip="Cài đặt hệ thống">
+        <span class="nav-left"><span class="nav-ico"><span data-ico="settings"></span></span><span class="nav-label">Cài đặt hệ thống</span></span>
+      </button>
+    </nav>
+
+    <div class="sidebar-footer">
+      <button id="btn-logout" class="nav-btn nav-danger" type="button" data-tooltip="Đăng xuất">
+        <span class="nav-left"><span class="nav-ico"><span data-ico="logout"></span></span><span class="nav-label">Đăng xuất</span></span>
+      </button>
+    </div>
+  </aside>
+
+  <div class="admin-workspace">
+    <header class="admin-topbar">
+      <div class="topbar-left">
+        <div class="breadcrumb">
+          <span class="bc-root">Quản trị bán hàng</span>
+          <span data-ico="caret-right"></span>
+          <span id="topbar-current-title" class="bc-current">Tổng quan trực tiếp</span>
+        </div>
+      </div>
+
+      <div class="topbar-right">
+        <span class="live-pill" id="realtime-status-pill" title="Tự động đồng bộ doanh thu và đơn hàng trực tiếp">
+          <span class="beacon"></span>
+          <span id="realtime-pill-text">Đồng bộ trực tiếp</span>
+        </span>
+
+        <button
+          id="topbar-theme-btn"
+          class="theme-switch"
+          type="button"
+          aria-label="Chuyển đổi giao diện Sáng / Tối"
+          title="Đổi giao diện Sáng / Tối"
+        >
+          <span data-ico="moon" data-ico-cls="theme-icon-dark"></span>
+          <span data-ico="sun" data-ico-cls="theme-icon-light"></span>
+          <span class="theme-label">Chế độ tối</span>
+        </button>
+
+        <button id="topbar-refresh" class="icon-btn" type="button" title="Làm mới dữ liệu ngay">
+          <span data-ico="refresh"></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="main-area" id="main-content"></main>
+  </div>
+</div>
